@@ -1,0 +1,100 @@
+SOUNDS
+
+Recordings, all CC0 1.0 (public domain): Kenney (kenney.nl), authors on OpenGameArt, and Freesound authors through FSD50K; gathered in the game-sound-effects collection. Files: freesound/chicken-1, freesound/chicken-2, freesound/chicken-3, freesound/drip-1, freesound/drip-2, freesound/drip-4, freesound/duck-1, freesound/duck-2, freesound/frying_sizzle-1, freesound/owl-2, freesound/pig-2, freesound/pig-3, freesound/pig-4, freesound/rooster-1, freesound/snore-1, freesound/wolf_howl-1, impact-sounds/footstep_concrete_000, impact-sounds/footstep_concrete_001, impact-sounds/footstep_concrete_002, impact-sounds/footstep_concrete_003, impact-sounds/footstep_concrete_004, impact-sounds/footstep_grass_000, impact-sounds/footstep_grass_001, impact-sounds/footstep_grass_002, impact-sounds/footstep_grass_003, impact-sounds/footstep_grass_004, impact-sounds/footstep_snow_000, impact-sounds/footstep_snow_001, impact-sounds/footstep_snow_002, impact-sounds/footstep_snow_003, impact-sounds/footstep_wood_000, impact-sounds/footstep_wood_001, impact-sounds/footstep_wood_002, impact-sounds/footstep_wood_003, impact-sounds/footstep_wood_004, impact-sounds/impactGlass_heavy_000, impact-sounds/impactGlass_heavy_001, impact-sounds/impactGlass_heavy_002, impact-sounds/impactGlass_light_000, impact-sounds/impactGlass_light_001, impact-sounds/impactGlass_light_002, impact-sounds/impactGlass_light_003, impact-sounds/impactMetal_light_000, impact-sounds/impactMetal_light_001, impact-sounds/impactMetal_light_002, impact-sounds/impactMining_000, impact-sounds/impactMining_001, impact-sounds/impactMining_002, impact-sounds/impactMining_003, impact-sounds/impactMining_004, impact-sounds/impactPlank_medium_000, impact-sounds/impactPlank_medium_001, impact-sounds/impactPlank_medium_002, impact-sounds/impactPlank_medium_003, impact-sounds/impactPunch_medium_000, impact-sounds/impactPunch_medium_001, impact-sounds/impactPunch_medium_002, impact-sounds/impactSoft_medium_000, impact-sounds/impactSoft_medium_001, impact-sounds/impactSoft_medium_002, impact-sounds/impactSoft_medium_003, impact-sounds/impactWood_medium_000, impact-sounds/impactWood_medium_001, impact-sounds/impactWood_medium_002, impact-sounds/impactWood_medium_003, opengameart/bird-3, opengameart/bird-4, opengameart/bird-5, opengameart/bubbles-1, opengameart/bubbles-2, opengameart/bubbles-3, opengameart/bubbles-5, opengameart/campfire-1, opengameart/cow-1, opengameart/crickets-2, opengameart/dig-1, opengameart/drink-1, opengameart/eat-1, opengameart/eat-2, opengameart/eat-4, opengameart/forest-1, opengameart/frog-1, opengameart/frog-2, opengameart/ground_slam-1, opengameart/ground_slam-2, opengameart/hiss-1, opengameart/hiss-3, opengameart/leaves-1, opengameart/leaves-2, opengameart/leaves-3, opengameart/leaves-4, opengameart/leaves-5, opengameart/ocean_wave-1, opengameart/ocean_wave-2, opengameart/ocean_wave-4, opengameart/pour-1, opengameart/roar-1, opengameart/roar-4, opengameart/roar-5, opengameart/seagull-2, opengameart/seagull-3, opengameart/sheep-1, opengameart/sheep-2, opengameart/sheep-3, opengameart/splash-1, opengameart/splash-2, opengameart/splash-3, opengameart/splash-5, opengameart/squish-1, opengameart/squish-3, opengameart/swim-1, opengameart/twig_snap-1, opengameart/twig_snap-2, opengameart/water_flow-2, opengameart/water_flow-3, opengameart/whoosh-4, opengameart/wind-4, opengameart/wing_flap-2, opengameart/wood_chop-2, opengameart/wood_chop-3, opengameart/wood_chop-4, opengameart/wood_chop-5, rpg-audio/cloth1, rpg-audio/cloth3, rpg-audio/creak1, rpg-audio/creak2, rpg-audio/creak3, rpg-audio/doorClose_1, rpg-audio/doorClose_3, rpg-audio/doorOpen_1, rpg-audio/footstep00, rpg-audio/footstep01, rpg-audio/footstep02, rpg-audio/footstep03, rpg-audio/handleCoins
+
+
+LETTERING: PIXELIFY SANS
+
+Copyright 2021 The Pixelify Sans Project Authors (https://github.com/eifetx/Pixelify-Sans)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
